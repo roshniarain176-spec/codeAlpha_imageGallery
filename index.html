@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moments - Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="hero">
+        <div class="hero-content">
+            <span class="eyebrow">✦ VISUAL JOURNAL</span>
+
+            <h1>
+                Moments<br>
+                <span>Worth Remembering.</span>
+            </h1>
+
+            <p>
+                A collection of beautiful places, peaceful views,
+                and unforgettable adventures.
+            </p>
+        </div>
+    </header>
+
+
+    <main class="container">
+
+        <div class="gallery-top">
+
+            <div>
+                <span class="section-label">EXPLORE</span>
+                <h2>My Gallery</h2>
+            </div>
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search moments..."
+                >
+            </div>
+
+        </div>
+
+
+        <div class="filters">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="nature">
+                🌿 Nature
+            </button>
+
+            <button class="filter-btn" data-filter="city">
+                🌆 City
+            </button>
+
+            <button class="filter-btn" data-filter="travel">
+                ✈️ Travel
+            </button>
+
+        </div>
+
+
+        <div class="gallery">
+
+            <article class="gallery-item" data-category="nature">
+
+                <div class="image-wrapper">
+                    <img
+                        src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1000&q=85"
+                        alt="Mountain View"
+                        data-title="Mountain View"
+                        data-category="Nature"
+                    >
+
+                    <div class="image-overlay">
+                        <span>View Image ↗</span>
+                    </div>
+                </div>
+
+                <div class="card-info">
+                    <div>
+                        <h3>Mountain View</h3>
+                        <p>Nature</p>
+                    </div>
+
+                    <span class="arrow">↗</span>
+                </div>
+
+            </article>
+
+
+            <article class="gallery-item" data-category="city">
+
+                <div class="image-wrapper">
+                    <img
+                        src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1000&q=85"
+                        alt="City Lights"
+                        data-title="City Lights"
+                        data-category="City"
+                    >
+
+                    <div class="image-overlay">
+                        <span>View Image ↗</span>
+                    </div>
+                </div>
+
+                <div class="card-info">
+                    <div>
+                        <h3>City Lights</h3>
+                        <p>City</p>
+                    </div>
+
+                    <span class="arrow">↗</span>
+                </div>
+
+            </article>
+
+
+            <article class="gallery-item" data-category="travel">
+
+                <div class="image-wrapper">
+                    <img
+                        src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=85"
+                        alt="Beach Escape"
+                        data-title="Beach Escape"
+                        data-category="Travel"
+                    >
+
+                    <div class="image-overlay">
+                        <span>View Image ↗</span>
+                    </div>
+                </div>
+
+                <div class="card-info">
+                    <div>
+                        <h3>Beach Escape</h3>
+                        <p>Travel</p>
+                    </div>
+
+                    <span class="arrow">↗</span>
+                </div>
+
+            </article>
+
+
+            <article class="gallery-item" data-category="nature">
+
+                <div class="image-wrapper">
+                    <img
+                        src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=85"
+                        alt="Green Forest"
+                        data-title="Green Forest"
+                        data-category="Nature"
+                    >
+
+                    <div class="image-overlay">
+                        <span>View Image ↗</span>
+                    </div>
+                </div>
+
+                <div class="card-info">
+                    <div>
+                        <h3>Green Forest</h3>
+                        <p>Nature</p>
+                    </div>
+
+                    <span class="arrow">↗</span>
+                </div>
+
+            </article>
+
+
+            <article class="gallery-item" data-category="city">
+
+                <div class="image-wrapper">
+                    <img
+                        src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=85"
+                        alt="Modern City"
+                        data-title="Modern City"
+                        data-category="City"
+                    >
+
+                    <div class="image-overlay">
+                        <span>View Image ↗</span>
+                    </div>
+                </div>
+
+                <div class="card-info">
+                    <div>
+                        <h3>Modern City</h3>
+                        <p>City</p>
+                    </div>
+
+                    <span class="arrow">↗</span>
+                </div>
+
+            </article>
+
+
+            <article class="gallery-item" data-category="travel">
+
+                <div class="image-wrapper">
+                    <img
+                        src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1000&q=85"
+                        alt="Travel Adventure"
+                        data-title="Travel Adventure"
+                        data-category="Travel"
+                    >
+
+                    <div class="image-overlay">
+                        <span>View Image ↗</span>
+                    </div>
+                </div>
+
+                <div class="card-info">
+                    <div>
+                        <h3>Travel Adventure</h3>
+                        <p>Travel</p>
+                    </div>
+
+                    <span class="arrow">↗</span>
+                </div>
+
+            </article>
+
+        </div>
+
+    </main>
+
+
+    <div class="lightbox" id="lightbox">
+
+        <button class="close" id="closeBtn">&times;</button>
+
+        <button class="nav prev" id="prevBtn">‹</button>
+
+        <div class="lightbox-content">
+
+            <img id="lightboxImg" src="" alt="">
+
+            <div class="lightbox-info">
+                <span id="lightboxCategory"></span>
+                <h2 id="lightboxTitle"></h2>
+            </div>
+
+        </div>
+
+        <button class="nav next" id="nextBtn">›</button>
+
+    </div>
+
+
+    <footer>
+        <p>Made with ✦ — Memories that last forever.</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
